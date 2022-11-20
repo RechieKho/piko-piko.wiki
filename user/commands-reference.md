@@ -55,3 +55,15 @@ Shutdown the computer. Might not work on real hardware.
 Arguments:
 
 `[ignored...]` - Ignored arguments.
+
+### `set` command
+```sh
+> set {variable} {value}
+```
+Set `{variable}` with `{value}`.
+
+Arguments:
+
+`{variable}` - A number for nth variable.
+
+`{value}` - A string value.

@@ -9,7 +9,7 @@ hack it.
 
 Resources for *playing* Piko-piko:
 
-- [Piko-piko's commands reference](user/commands-reference.md)
+- [Piko-piko's commands reference](https://github.com/RechieKho/piko-piko/wiki/commands-reference)
 
 Resources for *hacking* Piko-piko: 
 

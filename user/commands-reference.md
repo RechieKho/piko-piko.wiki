@@ -46,6 +46,8 @@ Arguments:
 
 `{message}` - Text to be printed.
 
+---
+
 ### `bye` command
 ```sh
 > bye [ignored...]
@@ -55,6 +57,8 @@ Shutdown the computer. Might not work on real hardware.
 Arguments:
 
 `[ignored...]` - Ignored arguments.
+
+---
 
 ### `set` command
 ```sh

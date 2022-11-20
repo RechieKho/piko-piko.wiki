@@ -12,8 +12,10 @@ Below is the table for deciphering the command's notation,
 | `[text]` | An optional text. You can either substitude or *omit* it when calling. In the example, `[options]` is an optional text. |
 | `{text}` | A mandatory text. You need to substitude it with the value you want and *cannot be omitted*. In the example, `{message}` is a mandatory text. |
 
+---
+
 ### `say` command
-```
+```sh
 > say [options] {message}
 ```
 Arguments: 

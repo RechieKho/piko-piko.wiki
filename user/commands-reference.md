@@ -1,5 +1,3 @@
-# Piko-piko's commands reference
-
 Before using this reference, it is important to know how to read the command's
 notation. Here is an example: 
 ```sh
@@ -9,15 +7,10 @@ notation. Here is an example:
 Below is the table for deciphering the command's notation, 
 | word | description |
 | ----- | ----- | 
-| `>` or `xxxxx` (at the start of the notation) | `>` indicates that it should be 
-executed on prompt or in buffer while `xxxxx` only can be executed in buffer. *It s
-houldn't be typed together with the command when calling the command.* |
-| text | A literal text. Just type it *exactly*. In the example, `say` is a
-literal text. |
-| [text] | An optional text. You can either substitude or *omit* it when calling. 
-In the example, `[options]` is an optional text. |
-| {text} | A mandatory text. You need to substitude it with the value you want
-and *cannot be omitted*. In the example, `{message}` is a mandatory text. |
+| `>` or `xxxxx` (at the start of the notation) | `>` indicates that it should be executed on prompt or in buffer while `xxxxx` only can be executed in buffer. *It shouldn't be typed together with the command when calling.* |
+| `text` | A literal text. Just type it *exactly*. In the example, `say` is a literal text. |
+| `[text]` | An optional text. You can either substitude or *omit* it when calling. In the example, `[options]` is an optional text. |
+| `{text}` | A mandatory text. You need to substitude it with the value you want and *cannot be omitted*. In the example, `{message}` is a mandatory text. |
 
 ### `say` command
 ```
@@ -45,7 +38,6 @@ Arguments:
 | `Y` | Bright yellow. |
 | `G` | Bright grey. |
 | `w` | white. |
-| `n` | New line after `{message}`. Number of new lines will be number of `n`s
-given. |
+| `n` | New line after `{message}`. Number of new lines will be number of `n`s given. |
 
 `{message}` - Text to be printed.

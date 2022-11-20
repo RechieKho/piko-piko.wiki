@@ -1,5 +1,3 @@
-# Piko-piko wiki Homepage
-
 **NOTE:** This wiki is incomplete!!!
 
 Welcome to the Piko-piko wiki!
@@ -10,7 +8,7 @@ code. This wiki will be explaining on how to play in Piko-piko and how to
 hack it.
 
 Resources for *playing* Piko-piko:
-- [Piko-piko's commands reference](user/commands.md)
+- [Piko-piko's commands reference](user/commands-reference.md)
 
 Resources for *hacking* Piko-piko: 
 *Content is on its way....*

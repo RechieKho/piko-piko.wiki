@@ -45,3 +45,13 @@ Arguments:
 | `n` | New line after `{message}`. Number of new lines will be number of `n`s given. |
 
 `{message}` - Text to be printed.
+
+### `bye` command
+```sh
+> bye [ignored...]
+```
+Shutdown the computer. Might not work on real hardware.
+
+Arguments:
+
+`[ignored...]` - Ignored arguments.

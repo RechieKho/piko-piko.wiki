@@ -71,3 +71,39 @@ Arguments:
 `{variable}` - A number for nth variable.
 
 `{value}` - A string value.
+
+---
+
+### `push` command
+```sh
+> push {variables...}
+```
+Push `{variables...}` onto stack from left to right.
+
+Arguments:
+
+`{variables...}` - Numbers for nth variables to be pushed onto stack.
+
+---
+
+### `pop` command
+```sh
+> pop {variables...}
+```
+Pop the stack and store the value onto `{variables...}` from left to right.
+
+Arguments:
+
+`{variables...}` - Numbers for nth variables to be popped from stack.
+
+---
+
+### `rst` command
+```sh
+> rst [ignored...]
+```
+Reset stack, discard all the value on stack.
+
+Arguments:
+
+`[ignored...]` - Ignored arguments.

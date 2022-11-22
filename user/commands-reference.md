@@ -68,7 +68,7 @@ Set `{variable}` with `{value}`.
 
 Arguments:
 
-`{variable}` - A number for nth variable.
+`{variable}` - Nth variable.
 
 `{value}` - A string value.
 

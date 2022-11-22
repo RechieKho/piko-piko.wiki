@@ -107,3 +107,82 @@ Reset stack, discard all the value on stack.
 Arguments:
 
 `[ignored...]` - Ignored arguments.
+
+---
+
+### `lsb` command 
+```sh
+> lsb [start] [count]
+```
+List rows in buffer.
+
+Arguments:
+
+`[start]` - Nth starting row.
+
+`[count]` - Number of row to be displayed.
+
+---
+
+### `=` command
+```sh
+> = {row} {value}
+```
+Set `{row}` in buffer with `{value}`.
+
+Arguments:
+
+`{row}` - Nth row.
+
+`{value}` - New string for the `{row}`.
+
+---
+
+### `stb` command
+```sh
+> stb {buffer}
+```
+Set `{buffer}` as active buffer.
+
+Arguments:
+
+`{buffer}` - Nth buffer.
+
+---
+
+### `clb` command
+```sh
+> clb [ignored...]
+```
+Clear current active buffer.
+
+Arguments:
+
+`[ignored...]` - Ignored arguments.
+
+---
+
+### `run` command
+```sh
+> run [ignored...]
+```
+Run buffer 0.
+
+Arguments:
+
+`[ignored...]` - Ignored arguments.
+
+---
+
+### `jump` command
+```sh
+xxxxx jump [direction] {row}
+```
+Jump to `{row}` in buffer if `[direction]` is not set.
+Else, jump by `{row}` relative to current executing row in `[direction]` direction.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced. 

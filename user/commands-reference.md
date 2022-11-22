@@ -186,3 +186,17 @@ Arguments:
 `[direction]` - Either `+` (downward) or `-` (upward).
 
 `{row}` - Nth row if `[direction]` not given, else row displaced. 
+
+---
+
+### `cmp` command
+```sh
+> cmp {value_a} {value_b}
+```
+Compare `{value_a}` with `{value_b}` (for conditional jump commands).
+
+Arguments:
+
+`{value_a}` - a string.
+
+`{value_b}` - a string.

@@ -200,3 +200,17 @@ Arguments:
 `{value_a}` - a string.
 
 `{value_b}` - a string.
+
+---
+
+### `jse` command
+```sh
+xxxxx jse [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as string. Call [`jump`](#jump-command) if it is equal.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.

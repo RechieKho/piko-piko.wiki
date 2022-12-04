@@ -214,3 +214,101 @@ Arguments:
 `[direction]` - Either `+` (downward) or `-` (upward).
 
 `{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `jsne` command
+```sh
+xxxxx jsne [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as string. Call [`jump`](#jump-command) if it is not equal.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `jue` command
+```sh
+xxxxx jue [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as unsigned interger (uint). Call [`jump`](#jump-command) if it is equal.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `june` command
+```sh
+xxxxx june [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as unsigned interger (uint). Call [`jump`](#jump-command) if it is not equal.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `jug` command
+```sh
+xxxxx jug [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as unsigned interger (uint). Call [`jump`](#jump-command) if `value_a` is greater than `value_b`.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `juge` command
+```sh
+xxxxx juge [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as unsigned interger (uint). Call [`jump`](#jump-command) if `value_a` is greater or equal to `value_b`.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `jul` command
+```sh
+xxxxx jul [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as unsigned interger (uint). Call [`jump`](#jump-command) if `value_a` is less than `value_b`.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `jule` command
+```sh
+xxxxx jule [direction] {row}
+```
+Compare values from [`cmp`](#cmp-command) as unsigned interger (uint). Call [`jump`](#jump-command) if `value_a` is less or equal to `value_b`.
+
+Arguments:
+
+`[direction]` - Either `+` (downward) or `-` (upward).
+
+`{row}` - Nth row if `[direction]` not given, else row displaced.

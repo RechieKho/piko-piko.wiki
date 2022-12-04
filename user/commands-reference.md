@@ -312,3 +312,93 @@ Arguments:
 `[direction]` - Either `+` (downward) or `-` (upward).
 
 `{row}` - Nth row if `[direction]` not given, else row displaced.
+
+---
+
+### `add` command
+```sh
+> add {variable} {uint_a} {uint_b}
+```
+Store the result of `{uint_a} + {uint_b}` to `{variable}`.
+
+Arguments:
+
+`{variable}` - Nth variable.
+
+`{uint_a}` - First unsigned interger.
+
+`{uint_b}` - Second unsigned interger.
+
+---
+
+### `sub` command
+```sh
+> sub {variable} {uint_a} {uint_b}
+```
+Store the result of `{uint_a} - {uint_b}` to `{variable}`.
+
+Arguments:
+
+`{variable}` - Nth variable.
+
+`{uint_a}` - First unsigned interger.
+
+`{uint_b}` - Second unsigned interger.
+
+---
+
+### `mul` command
+```sh
+> mul {variable} {uint_a} {uint_b}
+```
+Store the result of `{uint_a} * {uint_b}` to `{variable}`.
+
+Arguments:
+
+`{variable}` - Nth variable.
+
+`{uint_a}` - First unsigned interger.
+
+`{uint_b}` - Second unsigned interger.
+
+---
+
+### `div` command
+```sh
+> div {quotient} {remainder} {uint_a} {uint_b}
+```
+Divide `{uint_a}` with `{uint_b}`. Store the quotient to `{quotient}` variable and remainder to `{remainder}` variable.
+
+Arguments:
+
+`{quotient}` - Nth variable for resulting quotient.
+
+`{remainder}` - Nth variable for resulting remainder.
+
+`{uint_a}` - First unsigned interger.
+
+`{uint_b}` - Second unsigned interger.
+
+---
+
+### `load` command
+```sh
+> load {file}
+```
+Load data from `{file}` to current buffer.
+
+Arguments:
+
+`{file}` - Nth file.
+
+---
+
+### `load` command
+```sh
+> save {file}
+```
+save data from current buffer to `{file}`.
+
+Arguments:
+
+`{file}` - Nth file.

@@ -1,5 +1,3 @@
-**NOTE:** This wiki is incomplete!!!
-
 Welcome to the Piko-piko wiki!
 
 Piko-piko is a 16-bit x86 *toy* operating system that aim for extreme simplicity

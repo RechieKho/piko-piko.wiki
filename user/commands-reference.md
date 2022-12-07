@@ -402,3 +402,15 @@ save data from current buffer to `{file}`.
 Arguments:
 
 `{file}` - Nth file.
+
+---
+
+### `read` command
+```sh
+> read {variable}
+```
+Read user input and save it to `{variable}`.
+
+Arguments:
+
+`{variable}` - Nth variable.

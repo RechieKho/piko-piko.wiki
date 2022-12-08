@@ -414,3 +414,15 @@ Read user input and save it to `{variable}`.
 Arguments:
 
 `{variable}` - Nth variable.
+
+---
+
+### `cls` command
+```sh
+> cls [ignored...]
+```
+Clear the screen.
+
+Arguments:
+
+`[ignored...]` - Ignored arguments.

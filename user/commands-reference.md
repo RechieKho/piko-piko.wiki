@@ -124,20 +124,6 @@ Arguments:
 
 ---
 
-### `=` command
-```sh
-> = {row} {value}
-```
-Set `{row}` in buffer with `{value}`.
-
-Arguments:
-
-`{row}` - Nth row.
-
-`{value}` - New string for the `{row}`.
-
----
-
 ### `stb` command
 ```sh
 > stb {buffer}
@@ -147,6 +133,20 @@ Set `{buffer}` as active buffer.
 Arguments:
 
 `{buffer}` - Nth buffer.
+
+---
+
+### `=` command
+```sh
+> = {row} {value}
+```
+Set `{row}` in the active buffer with `{value}`.
+
+Arguments:
+
+`{row}` - Nth row.
+
+`{value}` - New string for the `{row}`.
 
 ---
 

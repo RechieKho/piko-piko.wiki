@@ -426,3 +426,15 @@ Clear the screen.
 Arguments:
 
 `[ignored...]` - Ignored arguments.
+
+---
+
+### `info` command
+```sh
+> info [ignored...]
+```
+Print the information of the build, which is the attributes of Piko-piko such as version, file count, buffer count and etc.
+
+Arguments:
+
+`[ignored...]` - Ignored arguments.
